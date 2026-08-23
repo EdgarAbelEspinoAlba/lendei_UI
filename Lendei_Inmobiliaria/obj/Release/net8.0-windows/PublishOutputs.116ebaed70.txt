@@ -1,0 +1,5 @@
+C:\Users\abel_\Downloads\Lendei_Inmobiliaria.exe
+C:\Users\abel_\Downloads\Lendei_Inmobiliaria.dll
+C:\Users\abel_\Downloads\Lendei_Inmobiliaria.deps.json
+C:\Users\abel_\Downloads\Lendei_Inmobiliaria.runtimeconfig.json
+C:\Users\abel_\Downloads\Lendei_Inmobiliaria.pdb

@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "dgSpecHash": "Fefh10rV/nc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\abel_\\OneDrive\\Documentos\\.NET\\.NET Form\\Lendei_Inmobiliaria\\lendei_UI\\Lendei_Inmobiliaria\\Lendei_Inmobiliaria.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\abel_\\.nuget\\packages\\metroframework\\1.2.0.3\\metroframework.1.2.0.3.nupkg.sha512",
+    "C:\\Users\\abel_\\.nuget\\packages\\metroframework.design\\1.2.0.3\\metroframework.design.1.2.0.3.nupkg.sha512",
+    "C:\\Users\\abel_\\.nuget\\packages\\metroframework.fonts\\1.2.0.3\\metroframework.fonts.1.2.0.3.nupkg.sha512",
+    "C:\\Users\\abel_\\.nuget\\packages\\metroframework.runtime\\1.2.0.3\\metroframework.runtime.1.2.0.3.nupkg.sha512",
+    "C:\\Users\\abel_\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.17763.57\\microsoft.windows.sdk.net.ref.10.0.17763.57.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "El paquete \"MetroFramework.Design 1.2.0.3\" se restauró con \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" en lugar de la plataforma de destino del proyecto \"net8.0-windows10.0.17763\". Puede que el paquete no sea totalmente compatible con el proyecto.",
+      "projectPath": "C:\\Users\\abel_\\OneDrive\\Documentos\\.NET\\.NET Form\\Lendei_Inmobiliaria\\lendei_UI\\Lendei_Inmobiliaria\\Lendei_Inmobiliaria.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\abel_\\OneDrive\\Documentos\\.NET\\.NET Form\\Lendei_Inmobiliaria\\lendei_UI\\Lendei_Inmobiliaria\\Lendei_Inmobiliaria.csproj",
+      "libraryId": "MetroFramework.Design",
+      "targetGraphs": [
+        "net8.0-windows10.0.17763"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "El paquete \"MetroFramework.Fonts 1.2.0.3\" se restauró con \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" en lugar de la plataforma de destino del proyecto \"net8.0-windows10.0.17763\". Puede que el paquete no sea totalmente compatible con el proyecto.",
+      "projectPath": "C:\\Users\\abel_\\OneDrive\\Documentos\\.NET\\.NET Form\\Lendei_Inmobiliaria\\lendei_UI\\Lendei_Inmobiliaria\\Lendei_Inmobiliaria.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\abel_\\OneDrive\\Documentos\\.NET\\.NET Form\\Lendei_Inmobiliaria\\lendei_UI\\Lendei_Inmobiliaria\\Lendei_Inmobiliaria.csproj",
+      "libraryId": "MetroFramework.Fonts",
+      "targetGraphs": [
+        "net8.0-windows10.0.17763"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "El paquete \"MetroFramework.RunTime 1.2.0.3\" se restauró con \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" en lugar de la plataforma de destino del proyecto \"net8.0-windows10.0.17763\". Puede que el paquete no sea totalmente compatible con el proyecto.",
+      "projectPath": "C:\\Users\\abel_\\OneDrive\\Documentos\\.NET\\.NET Form\\Lendei_Inmobiliaria\\lendei_UI\\Lendei_Inmobiliaria\\Lendei_Inmobiliaria.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\abel_\\OneDrive\\Documentos\\.NET\\.NET Form\\Lendei_Inmobiliaria\\lendei_UI\\Lendei_Inmobiliaria\\Lendei_Inmobiliaria.csproj",
+      "libraryId": "MetroFramework.RunTime",
+      "targetGraphs": [
+        "net8.0-windows10.0.17763"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>C:\Users\abel_\OneDrive\Documentos\.NET\.NET Form\Lendei_Inmobiliaria\Lendei_Inmobiliaria\Properties\PublishProfiles\FolderProfile.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="IU\Index.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="IU\Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="IU\Splash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Tools\ModalDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

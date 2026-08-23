@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lendei_Inmobiliaria", "Lendei_Inmobiliaria\Lendei_Inmobiliaria.csproj", "{52139477-D244-4C39-B5FF-F61704604F42}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "SetupLendei", "SetupLendei\SetupLendei.vdproj", "{44A2A3A2-0EE6-817D-2B68-CA260F17C84C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{52139477-D244-4C39-B5FF-F61704604F42}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52139477-D244-4C39-B5FF-F61704604F42}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52139477-D244-4C39-B5FF-F61704604F42}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52139477-D244-4C39-B5FF-F61704604F42}.Release|Any CPU.Build.0 = Release|Any CPU
+		{44A2A3A2-0EE6-817D-2B68-CA260F17C84C}.Debug|Any CPU.ActiveCfg = Debug
+		{44A2A3A2-0EE6-817D-2B68-CA260F17C84C}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9A7A9D3F-3AA6-46EC-A943-45E9B8736119}
+	EndGlobalSection
+EndGlobal

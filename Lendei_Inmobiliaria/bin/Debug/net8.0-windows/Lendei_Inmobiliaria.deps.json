@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Lendei_Inmobiliaria/1.0.0": {
+        "runtime": {
+          "Lendei_Inmobiliaria.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Lendei_Inmobiliaria/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
